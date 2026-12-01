@@ -1,5 +1,14 @@
 # Changelog
 
+## [v2.3.0](https://github.com/hibbitts-design/docsify-open-course-starter-kit/releases/tag/v2.3.0)
+### 12/01/2026
+
+**New:**
+* `announcement-card` style: add it to an announcement (`class="announcement announcement-card"`) for a calm card with light-label headings and rounded date pills; plain announcements look as before
+
+**Improved:**
+* Sample course home: the This Week box uses `announcement-card`, with a rounded button
+
 ## [v2.2.2](https://github.com/hibbitts-design/docsify-open-course-starter-kit/releases/tag/v2.2.2)
 ### 11/30/2026
 
