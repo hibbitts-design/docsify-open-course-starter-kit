@@ -1,4 +1,4 @@
-<blockquote class="announcement">
+<blockquote class="announcement announcement-card">
 
 # What’s Happening This Week
 ## How to explore the problem space?
@@ -9,7 +9,7 @@
 ### Required Reading
 * [The Skeptic’s Guide To Low-Fidelity Prototyping](https://www.smashingmagazine.com/2014/10/the-skeptics-guide-to-low-fidelity-prototyping/)
 
-[Required Reading Quiz due Jun 4th](https://canvas.sfu.ca/courses/44038/quizzes/166553 ':class=button')
+[Required Reading Quiz due Jun 4th](https://canvas.sfu.ca/courses/44038/quizzes/166553 ':class=button-rounded')
 
 </blockquote>
 
