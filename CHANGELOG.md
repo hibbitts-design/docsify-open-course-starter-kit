@@ -1,5 +1,11 @@
 # Changelog
 
+## [v2.3.1](https://github.com/hibbitts-design/docsify-open-course-starter-kit/releases/tag/v2.3.1)
+### 12/01/2026
+
+**Bugfix:**
+* The announcement-card spacing from v2.3.0 now reaches sites that load the kit from jsDelivr
+
 ## [v2.3.0](https://github.com/hibbitts-design/docsify-open-course-starter-kit/releases/tag/v2.3.0)
 ### 12/01/2026
 
