@@ -1,7 +1,7 @@
 # Changelog
 
 ## [v2.3.4](https://github.com/hibbitts-design/docsify-open-course-starter-kit/releases/tag/v2.3.4)
-### XX/XX/2026
+### 12/02/2026
 
 **Improved:**
 * The Continue where you left off link starts off, as students go by the week – uncomment its line in `docs/index.html` to turn it on
