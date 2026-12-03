@@ -222,6 +222,8 @@ For example, here is a [Docsify Open Course Site hosted within a Canvas course](
 [Markdown Here Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Here-Cheatsheet)  
 [Markdown Guide](https://www.markdownguide.org/)  
 
+Drafting with help from a generative AI tool? Markdown is the plain text these tools already use, so a draft drops straight in and stays easy to edit by hand. Ask it to reply in Markdown, review the draft, then paste it into a page's `.md` file in the `docs` folder.
+
 💡 Content Display Tips and Techniques
 ---
 **Including Code Blocks**  
