@@ -2,7 +2,7 @@
 
 # Welcome to CPT-363 User Interface Design 👋🏼  
 
- To help orientate yourself to the course, explore the [course syllabus](https://canvas.sfu.ca/courses/44038/assignments/syllabus). You may also want to view a brief tour of [Blackboard Collaborate Ultra](https://www.youtube.com/watch?v=1W4sGpVmJaY).
+ To help orientate yourself to the course, explore the [course syllabus](https://canvas.sfu.ca/courses/3703/assignments/syllabus). You may also want to view a brief tour of [Blackboard Collaborate Ultra](https://www.youtube.com/watch?v=1W4sGpVmJaY).
 
 Is this your first online course? If so, you might find these articles of help:
 

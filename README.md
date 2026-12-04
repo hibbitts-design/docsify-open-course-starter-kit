@@ -106,7 +106,7 @@ You can also clone (i.e download) a copy of your repository to your computer and
 ---  
 
 ![ Docsify Open Course Page Embedded into the Canvas LMS](https://raw.githubusercontent.com/paulhibbitts/github-repo-images/master/docsify-oc-canvas.png)
-_Figure 2. Docsify Open Course Page Embedded into the Canvas LMS. Explore an example Canvas LMS course using Docsify Open Course pages for content at [https://canvas.sfu.ca/courses/44038/](https://canvas.sfu.ca/courses/44038)_
+_Figure 2. Docsify Open Course Page Embedded into the Canvas LMS. Explore an example Canvas LMS course using Docsify Open Course pages for content at [https://canvas.sfu.ca/courses/3703/](https://canvas.sfu.ca/courses/3703)_
 
 The optional `embedded` (all lowercase) URL parameter hides a site’s sidebar for seamlessly embedding Docsify page content within another platform such as Canvas LMS, Moodle, Microsoft Teams or being displayed in an existing or new Browser tab. The parameter `standalone` is supported as an alias for `embedded`.
 
@@ -202,12 +202,12 @@ The most likely cause of not seeing your Docsify site on GitHub Pages is that th
 
 As Docsify Open Course Starter Kit does not require a web server, it can actually be hosted on many LMSs that support file libraries such as Canvas and Moodle.
 
-For example, here is a [Docsify Open Course Site hosted within a Canvas course](https://canvas.sfu.ca/courses/44038/files/15884796/download). Single Docsify Open Course site pages can also be embedded while hosted on the same system.
+For example, here is a [Docsify Open Course Site hosted within a Canvas course](https://canvas.sfu.ca/courses/3703/files/223590/download). Single Docsify Open Course site pages can also be embedded while hosted on the same system.
 
 **Hosting a Docsify Open Course Site on your LMS**
 1. Tap **Download** on your repository page
 2. Upload to your LMS file storage area, and unzip the upload file
-3. Based on your LMS, determine the external URL required to load the `index.html` file within the Docsify `Docs` folder. In Canvas, an example URL would look similar to `https://canvas.sfu.ca/courses/44038/files/15884796/download`.
+3. Based on your LMS, determine the external URL required to load the `index.html` file within the Docsify `Docs` folder. In Canvas, an example URL would look similar to `https://canvas.sfu.ca/courses/3703/files/223590/download`.
 
 | :warning: | Once hosted within your LMS, changes made to the source GitHub repository are no longer automatically reflected on your hosted Docsify site. Any GitHub repository updates must be manually uploaded to the LMS file library area. |
 |---|:--|
@@ -305,7 +305,7 @@ When the Docsify v5 theme is enabled, to style Blockquotes similarly to the defa
   </ul>
 
   <p>
-    <a href="https://canvas.sfu.ca/courses/44038/quizzes/166553" class="button primary">
+    <a href="https://canvas.sfu.ca/courses/3703/quizzes/10787" class="button primary">
       Required Reading Quiz due Jun 4th
     </a>
   </p>
@@ -345,25 +345,25 @@ When the Docsify v5 theme is enabled, to style Blockquotes similarly to the defa
 `button`  
 
 ```markdown
-[Required Reading Quiz due Jun 4th](https://canvas.sfu.ca/courses/44038/quizzes/166553 ':class=button')
+[Required Reading Quiz due Jun 4th](https://canvas.sfu.ca/courses/3703/quizzes/10787 ':class=button')
 ```
 
 `button-rounded`  
 
 ```markdown
-[Required Reading Quiz due Jun 4th](https://canvas.sfu.ca/courses/44038/quizzes/166553 ':class=button-rounded')
+[Required Reading Quiz due Jun 4th](https://canvas.sfu.ca/courses/3703/quizzes/10787 ':class=button-rounded')
 ```
 
 `button-secondary`  
 
 ```markdown
-[Required Reading Quiz due Jun 4th](https://canvas.sfu.ca/courses/44038/quizzes/166553 ':class=button-secondary')
+[Required Reading Quiz due Jun 4th](https://canvas.sfu.ca/courses/3703/quizzes/10787 ':class=button-secondary')
 ```
 
 `button-rounded-secondary`  
 
 ```markdown
-[Required Reading Quiz due Jun 4th](https://canvas.sfu.ca/courses/44038/quizzes/166553 ':class=button-rounded-secondary')
+[Required Reading Quiz due Jun 4th](https://canvas.sfu.ca/courses/3703/quizzes/10787 ':class=button-rounded-secondary')
 ```
 
 `card`
@@ -694,7 +694,7 @@ CSS:
 
 Markdown:  
 ```markdown
-[Required Reading Quiz due Jun 4th](https://canvas.sfu.ca/courses/44038/quizzes/166553 ':class=mybutton')
+[Required Reading Quiz due Jun 4th](https://canvas.sfu.ca/courses/3703/quizzes/10787 ':class=mybutton')
 ```
 
 Docsify theme settings can also be configured, as seen in the examples provided in the default `custom.css` file.
