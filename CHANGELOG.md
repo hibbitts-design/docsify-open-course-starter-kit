@@ -5,6 +5,7 @@
 
 **Improved:**
 * Week 1's PDF shows in the browser's own PDF viewer, as in Grav, in place of Google's viewer, which sometimes started a download
+* The search box, when switched on, goes below the course name, as in the Open Publishing Starter Kit
 
 ## [v2.3.5](https://github.com/hibbitts-design/docsify-open-course-starter-kit/releases/tag/v2.3.5)
 ### 12/05/2026
