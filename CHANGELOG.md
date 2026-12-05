@@ -1,7 +1,7 @@
 # Changelog
 
 ## [v2.3.6](https://github.com/hibbitts-design/docsify-open-course-starter-kit/releases/tag/v2.3.6)
-### XX/XX/2026
+### 12/05/2026
 
 **Improved:**
 * Week 1's PDF shows in the browser's own PDF viewer, as in Grav, in place of Google's viewer, which sometimes started a download
