@@ -1,7 +1,7 @@
 # Changelog
 
 ## [v2.3.7](https://github.com/hibbitts-design/docsify-open-course-starter-kit/releases/tag/v2.3.7)
-### XX/XX/2026
+### 12/05/2026
 
 **Improved:**
 * The search box, when switched on, goes below the course name, as in the Open Publishing Starter Kit
