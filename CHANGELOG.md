@@ -1,5 +1,11 @@
 # Changelog
 
+## [v2.3.8](https://github.com/hibbitts-design/docsify-open-course-starter-kit/releases/tag/v2.3.8)
+### XX/XX/2026
+
+**Improved:**
+* The LMS Topics page's A–Z line is plain text, as on the Topics page, so headings don't skip a level
+
 ## [v2.3.7](https://github.com/hibbitts-design/docsify-open-course-starter-kit/releases/tag/v2.3.7)
 ### 12/05/2026
 
