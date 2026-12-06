@@ -4,6 +4,7 @@
 ### XX/XX/2026
 
 **Improved:**
+* Buttons have white text in dark mode too, so they meet WCAG AA contrast
 * The LMS Topics page's A–Z line is plain text, as on the Topics page, so headings don't skip a level
 
 ## [v2.3.7](https://github.com/hibbitts-design/docsify-open-course-starter-kit/releases/tag/v2.3.7)
