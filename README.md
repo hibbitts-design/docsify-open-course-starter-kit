@@ -212,6 +212,11 @@ For example, here is a [Docsify Open Course Site hosted within a Canvas course](
 | :warning: | Once hosted within your LMS, changes made to the source GitHub repository are no longer automatically reflected on your hosted Docsify site. Any GitHub repository updates must be manually uploaded to the LMS file library area. |
 |---|:--|
 
+🧭 AI Use of Your Pages
+---
+
+Your pages' Markdown files are public at your site's address. To point AI tools to them, add an `llms.txt` file to the `docs` folder; to ask AI crawlers not to use your pages, add a `robots.txt` file there instead. Either takes effect once your site has its own domain, as AI tools look for them only at its top level. The [Docsify Site Starter](https://docsify-site-starter.hibbittsdesign.org/) can make either one when you start a new site.
+
 📚 Docsify and Markdown Resources
 ---
 **Docsify**  
