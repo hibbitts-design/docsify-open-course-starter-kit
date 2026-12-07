@@ -1,7 +1,7 @@
 <blockquote class="announcement announcement-card">
 
 # What’s Happening This Week
-## How to explore the problem space?
+## How to explore and communicate possible design solutions?
 ### Important Reminders
 * [Journey Map](#) assignment <span class='badge'> Sun Jun 12th 11:59pm PDT</span>
 * [Course Reflection Log](#) assignment <span class='badge'> Wed Aug 3rd 11:59pm PDT</span>

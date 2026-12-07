@@ -19,7 +19,7 @@
 :fas fa-book fa-fw: [What is a User Journey Map?](https://web.archive.org/web/20240529135433/https://www.aytech.ca/blog/user-journey-map/)  
 
 ## :fas fa-calendar fa-pull-left: Week 4 (May 30 - Jun 5)
-**[How to explore the problem space?](https://canvas.sfu.ca/courses/3703/modules/items/66067)**  
+**[How to explore and communicate possible design solutions?](https://canvas.sfu.ca/courses/3703/modules/items/66067)**  
 :fas fa-desktop fa-fw: [Prototyping](https://docs.google.com/presentation/d/e/2PACX-1vRnnRFelgw1ksq_p8Eryg3dnyLCRRLPf5fBgdwdv9p-tCIwcxqWvzDGrGbjxGHL7HqEJVpmV26ntk3a/pub?start=false&loop=false&delayms=3000)   
 :fas fa-book fa-fw: [The Skeptic’s Guide To Low-Fidelity Prototyping](https://www.smashingmagazine.com/2014/10/the-skeptics-guide-to-low-fidelity-prototyping/)  
 :fas fa-users fa-fw: In-class office hours (tentative)  

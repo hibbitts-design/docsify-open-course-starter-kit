@@ -1,6 +1,6 @@
 ![Wireframe](images/6968244538_4c0f7c7e64_k.jpg ':class=banner-image')
 
-# How to explore the problem space?
+# How to explore and communicate possible design solutions?
 
 ## Summaries and Questions  
 [May 30th Class One-minute Summaries](https://canvas.sfu.ca/courses/3703/assignments)
