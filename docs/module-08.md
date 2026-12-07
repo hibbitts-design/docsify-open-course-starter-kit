@@ -14,11 +14,6 @@
 [User Research Report](https://canvas.sfu.ca/courses/3703/assignments)  
 [Informed Consent Materials](https://canvas.sfu.ca/courses/3703/files)  
 
-## Supplemental Materials  
-[What People Are Really Doing Video](https://vimeo.com/7099570)  
-
-<div class="video-container-16by9"><iframe src="https://player.vimeo.com/video/7099570" title="Video" frameborder="0" allowfullscreen="true"></iframe></div>
-
 ## Required Reading  
 
 <a class="embedly-card" data-card-theme="light" data-card-controls="0" data-card-align="left" href="https://www.smashingmagazine.com/2013/09/5-step-process-conducting-user-research/">https://www.smashingmagazine.com/2013/09/5-step-process-conducting-user-research/</a>
