@@ -1,11 +1,15 @@
 # Changelog
 
 ## [v2.3.8](https://github.com/hibbitts-design/docsify-open-course-starter-kit/releases/tag/v2.3.8)
-### XX/XX/2026
+### 12/07/2026
 
 **Improved:**
 * Buttons have white text in dark mode too, so they meet WCAG AA contrast
 * The LMS Topics page's A–Z line is plain text, as on the Topics page, so headings don't skip a level
+* The example course has all 13 weeks, filled in from the same SFU course, with Weeks 10–13 hidden in the sidebar until they're ready
+* Slides and videos have titles for screen readers, and each Schedule week heading is a single link with its icon
+* The example course is named CPT-363 User Interface Design, in place of the kit's name
+* The example's footer file has the one-line license the Open Publishing Starter Kit describes, the Contact page uses Your Name, and the Course Welcome page no longer mentions Blackboard Collaborate
 
 ## [v2.3.7](https://github.com/hibbitts-design/docsify-open-course-starter-kit/releases/tag/v2.3.7)
 ### 12/05/2026
