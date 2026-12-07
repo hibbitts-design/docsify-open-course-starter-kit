@@ -6,6 +6,7 @@
 **Improved:**
 * Week 8 no longer has the What People Are Really Doing video, as it's no longer available
 * Week 3's User Journey Map reading and the Course Welcome's Successful Online Learner link use archived copies, as the original pages are gone
+* Week 4's topic is How to explore and communicate possible design solutions? everywhere, matching its prototyping reading
 
 ## [v2.3.8](https://github.com/hibbitts-design/docsify-open-course-starter-kit/releases/tag/v2.3.8)
 ### 12/07/2026
