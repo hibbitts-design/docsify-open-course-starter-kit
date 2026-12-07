@@ -293,11 +293,11 @@ When the Docsify v5 theme is enabled, to style Blockquotes similarly to the defa
 ```html
 <blockquote class="announcement">
   <h2>What’s Happening This Week</h2>
-  <h3>How to explore the problem space?</h3>
+  <h3>How to explore and communicate possible design solutions?</h3>
   <h4>Important Reminders</h4>
   <ul>
-    <li><a href="#">Journey Map</a> assignment <span class='badge'> Tue Jun 12th 11:59pm PDT</span></li>
-    <li><a href="#">Course Reflection Log</a> assignment <span class='badge'> Fri Aug 3rd 11:59pm PDT</span></li>
+    <li><a href="#">Journey Map</a> assignment <span class='badge'> Sun Jun 12th 11:59pm PDT</span></li>
+    <li><a href="#">Course Reflection Log</a> assignment <span class='badge'> Wed Aug 3rd 11:59pm PDT</span></li>
   </ul>
 
   <h4>Required Reading</h4>
@@ -320,19 +320,19 @@ When the Docsify v5 theme is enabled, to style Blockquotes similarly to the defa
 `badge`  
 
 ```html
-<span class='badge'> Tue Jun 12th 11:59pm PDT</span>
+<span class='badge'> Sun Jun 12th 11:59pm PDT</span>
 ```
 
 ```html
-<span class='badge' style='--badge-bg-color: #0164db;'> Tue Jun 12th 11:59pm PDT</span>
+<span class='badge' style='--badge-bg-color: #0164db;'> Sun Jun 12th 11:59pm PDT</span>
 ```
 
 ```html
-<span class='badge' style='--badge-bg-color: #e7c500; --badge-text-color: #000;'> Tue Jun 12th 11:59pm PDT</span>
+<span class='badge' style='--badge-bg-color: #e7c500; --badge-text-color: #000;'> Sun Jun 12th 11:59pm PDT</span>
 ```
 
 ```html
-<span class='badge'> [Tue May 16 2:30pm PT](https://www.timeanddate.com/worldclock/fixedtime.html?msg=CMPT-363+Blackboard+Mini-lectures+and+Activities&iso=20220516T1430&p1=256&ah=1&am=50)</span>  
+<span class='badge'> [Mon May 16 2:30pm PT](https://www.timeanddate.com/worldclock/fixedtime.html?msg=CMPT-363+Mini-lectures+and+Activities&iso=20220516T1430&p1=256&ah=1&am=50)</span>  
 ```
 
 `banner-image` (cropped to height of 250px on large screens, 125px on small screens)  
