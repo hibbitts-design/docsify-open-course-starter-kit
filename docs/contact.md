@@ -1,8 +1,8 @@
 # Contact
 
 ## Course Instructor  
-Some Name  
-somename@somewhere.edu  
+Your Name  
+your.name@example.edu  
 
 Online office hours:  
 Mondays 12:00-1:30pm  

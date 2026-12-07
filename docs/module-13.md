@@ -1,15 +1,8 @@
-![Image Description](images/dave-hoefler-vl2uAIdBWJ8-unsplash.jpg ':class=banner-image')
+![SFU Djavad Mowafaghian Courtyard](images/35899263465_e2f708c950_k.jpg ':class=banner-image')
 
-# Module Title
+# What can we learn from UX practitioners?
 
-## Content Header
-Module content here.
+A guest speaker shares how they use UX methods in their day-to-day work.
 
-## Content Header
-Module content here.
-
-## Content Header  
-Module content here.
-
-## Content Header
-Module content here.
+## Summaries and Questions  
+[Aug 1st Class One-minute Summaries](https://canvas.sfu.ca/courses/3703/assignments)

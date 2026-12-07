@@ -1,15 +1,5 @@
-![Image Description](images/dave-hoefler-vl2uAIdBWJ8-unsplash.jpg ':class=banner-image')
+![Multiple people at a table sketching on PostIt notes](images/3343696373_40d3c17909_o.jpg ':class=banner-image')
 
-# Module Title
+# How to get useful feedback on your design work?
 
-## Content Header
-Module content here.
-
-## Content Header
-Module content here.
-
-## Content Header  
-Module content here.
-
-## Content Header
-Module content here.
+Bring your current design work to an instructor design review (times TBD) for feedback before your final presentation – there is no regular class this week.
