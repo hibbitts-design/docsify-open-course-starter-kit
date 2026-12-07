@@ -16,7 +16,7 @@
 :fas fa-keyboard fa-fw: [Journey Map](https://canvas.sfu.ca/courses/3703/files/folder/Handouts/Journey%20Map%20Assignment) <span class='badge'> Sun Jun 12th 11:59pm PDT</span>  
 :fas fa-folder fa-fw: [Informed Consent Materials](https://canvas.sfu.ca/courses/3703/files/folder/Handouts/Informed%20Consent)  
 :fas fa-desktop fa-fw: [Strategic UX Design](https://docs.google.com/presentation/d/e/2PACX-1vRnnRFelgw1ksq_p8Eryg3dnyLCRRLPf5fBgdwdv9p-tCIwcxqWvzDGrGbjxGHL7HqEJVpmV26ntk3a/pub?start=false&loop=false&delayms=3000)   
-:fas fa-book fa-fw: [What is a User Journey Map?](https://www.aytech.ca/blog/user-journey-map/)  
+:fas fa-book fa-fw: [What is a User Journey Map?](https://web.archive.org/web/20240529135433/https://www.aytech.ca/blog/user-journey-map/)  
 
 ## [:fas fa-calendar fa-pull-left: Week 4 (May 30 - Jun 5)](module-04)
 **How to explore the problem space?**  

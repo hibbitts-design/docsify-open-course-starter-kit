@@ -15,4 +15,4 @@
 [Journey Map](https://canvas.sfu.ca/courses/3703/files/folder/Handouts/Journey%20Map%20Assignment)  
 
 ## Required Reading  
-<a class="embedly-card" data-card-theme="light" data-card-controls="0" data-card-align="left" href="https://www.aytech.ca/blog/user-journey-map/">What is a User Journey Map?</a>
+[What is a User Journey Map?](https://web.archive.org/web/20240529135433/https://www.aytech.ca/blog/user-journey-map/) (archived copy)
