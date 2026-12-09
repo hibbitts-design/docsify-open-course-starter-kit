@@ -13,7 +13,7 @@
 <!-- - [Week 11 (Jul 18 - 24)](module-11) -->
 <!-- - [Week 12 (Jul 25 - 31)](module-12) -->
 <!-- - [Week 13 (Aug 1 - 7)](module-13) -->
-- **LMS Links**
+- **Quick Links**
   - [![Calendar Icon](https://api.iconify.design/fa6-solid/calendar.svg?height=16&color=%23808080)Calendar](https://canvas.sfu.ca/courses/3703/calendar)
   - [![Assignments Icon](https://api.iconify.design/fa6-solid/pencil.svg?height=16&color=%23808080)Assignments](https://canvas.sfu.ca/courses/3703/assignments)
   - [![Quizzes Icon](https://api.iconify.design/fa6-solid/circle-check.svg?height=16&color=%23808080)Quizzes](https://canvas.sfu.ca/courses/3703/quizzes)

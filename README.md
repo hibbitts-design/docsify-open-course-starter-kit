@@ -11,7 +11,7 @@
 
 **Rather skip GitHub Pages?** The same kind of site works with [Docsify-This](https://docsify-this.net), straight from your Markdown files in any public repo – start from its [Course Site template](https://github.com/hibbitts-design/docsify-this-multiple-page-course-site). Choose this kit when you want your own web address and full control of styling; a site started with Docsify-This moves to it as it is.
 
-**Want your own weeks and dates first?** The [Docsify Site Starter](https://docsify-site-starter.hibbittsdesign.org/) lays out a new course with your own weeks, dates and LMS links, shows it live as you go, and downloads it as this kit, with your pages in its `docs/` folder.
+**Want your own weeks and dates first?** The [Docsify Site Starter](https://docsify-site-starter.hibbittsdesign.org/) lays out a new course with your own weeks, dates and Quick Links, shows it live as you go, and downloads it as this kit, with your pages in its `docs/` folder.
 
 Docsify sites draw their pages in the browser, with page addresses after a `#`, so search engines like Google, Bing, or DuckDuckGo index little more than the home page.
 
@@ -129,6 +129,9 @@ https://hibbitts-design.github.io/demo-docsify-open-course-starter-kit/#/resourc
 
 Example Docsify page displaying only page content with a page Table of Contents included:  
 https://hibbitts-design.github.io/demo-docsify-open-course-starter-kit/#/resources?embedded=true&toc=true  
+
+Showing the schedule inside your LMS? `docs/lms-schedule.md` is a copy of the Schedule with links to your LMS's modules instead of this site's pages, so students stay in the LMS. Replace its links with your own modules' addresses, then embed it like any other page:  
+https://hibbitts-design.github.io/demo-docsify-open-course-starter-kit/#/lms-schedule?embedded=true  
 
 To optionally override the hiding of the navbar when displaying only page content, use the following:
 
