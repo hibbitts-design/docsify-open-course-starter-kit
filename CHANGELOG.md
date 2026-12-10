@@ -1,7 +1,7 @@
 # Changelog
 
 ## [v2.3.10](https://github.com/hibbitts-design/docsify-open-course-starter-kit/releases/tag/v2.3.10)
-### XX/XX/2026
+### 12/09/2026
 
 **New:**
 * Card images on the left in rows (`card-images-side` with `card-list-rows`), as in Grav Open Publishing Space
