@@ -1,5 +1,11 @@
 # Changelog
 
+## [v2.3.11](https://github.com/hibbitts-design/docsify-open-course-starter-kit/releases/tag/v2.3.11)
+### 12/11/2026
+
+**New:**
+* The Edit this Page link can open each page's Markdown as plain text instead (`editThisPageLinkTo`), like the This page as Markdown link in Grav Open Publishing Space
+
 ## [v2.3.10](https://github.com/hibbitts-design/docsify-open-course-starter-kit/releases/tag/v2.3.10)
 ### 12/09/2026
 
