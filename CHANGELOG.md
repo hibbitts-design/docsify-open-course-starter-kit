@@ -1,5 +1,11 @@
 # Changelog
 
+## [v2.3.13](https://github.com/hibbitts-design/docsify-open-course-starter-kit/releases/tag/v2.3.13)
+### 12/14/2026
+
+**New:**
+* The Edit this Page link can go to the repository itself instead (`editThisPageLinkTo = 'repo'`), with a folder emoji – one link on every page to the course's files
+
 ## [v2.3.12](https://github.com/hibbitts-design/docsify-open-course-starter-kit/releases/tag/v2.3.12)
 ### 12/12/2026
 
