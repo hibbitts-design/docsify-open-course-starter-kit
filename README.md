@@ -390,6 +390,8 @@ When the Docsify v5 theme is enabled, to style Blockquotes similarly to the defa
 </div>
 ```
 
+Add `<!-- {docsify-ignore} -->` after a card's title to keep it out of the sidebar's list of page headings.
+
 `card-list`
 
 ```html
