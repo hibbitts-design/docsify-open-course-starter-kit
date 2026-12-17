@@ -1,4 +1,5 @@
 - [Course Welcome](course-welcome)
+- [Modules](modules)
 - [Week 1 (May 9 - 15)](module-01)
 - [Week 2 (May 16 - 22)](module-02)
 - [Week 3 (May 23 - 29)](module-03)
