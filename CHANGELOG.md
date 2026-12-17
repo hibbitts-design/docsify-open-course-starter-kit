@@ -1,5 +1,11 @@
 # Changelog
 
+## [v2.3.16](https://github.com/hibbitts-design/docsify-open-course-starter-kit/releases/tag/v2.3.16)
+### XX/XX/2026
+
+**Improved:**
+* A card list has the same space below it as between its cards, giving a heading after it room
+
 ## [v2.3.15](https://github.com/hibbitts-design/docsify-open-course-starter-kit/releases/tag/v2.3.15)
 ### 12/17/2026
 
