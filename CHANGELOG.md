@@ -4,7 +4,10 @@
 ### 12/17/2026
 
 **New:**
-* Card titles can show in the heading colour, underlined, with a theme-coloured border, only while the card is hovered or focused (`card-titles-plain`, added to a card list)
+* Card titles can show in the heading colour, underlined only while the card is hovered or focused (`card-titles-plain`, added to a card list)
+
+**Improved:**
+* Every card that is a link shows a theme-coloured border while hovered or focused
 
 ## [v2.3.14](https://github.com/hibbitts-design/docsify-open-course-starter-kit/releases/tag/v2.3.14)
 ### 12/16/2026
