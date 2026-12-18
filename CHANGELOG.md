@@ -5,6 +5,7 @@
 
 **Improved:**
 * The Use this Template button uses the site's font
+* The Use this Template button's look is in docsify-v5-core.css (its `template-button` class), so restyling it doesn't touch the pages
 
 ## [v2.3.19](https://github.com/hibbitts-design/docsify-open-course-starter-kit/releases/tag/v2.3.19)
 ### 12/18/2026
