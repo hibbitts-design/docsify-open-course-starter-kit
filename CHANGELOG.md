@@ -1,5 +1,11 @@
 # Changelog
 
+## [v2.3.20](https://github.com/hibbitts-design/docsify-open-course-starter-kit/releases/tag/v2.3.20)
+### XX/XX/2026
+
+**Improved:**
+* The Use this Template button uses the site's font
+
 ## [v2.3.19](https://github.com/hibbitts-design/docsify-open-course-starter-kit/releases/tag/v2.3.19)
 ### 12/18/2026
 
