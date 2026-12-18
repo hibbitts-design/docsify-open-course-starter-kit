@@ -1,5 +1,11 @@
 # Changelog
 
+## [v2.3.19](https://github.com/hibbitts-design/docsify-open-course-starter-kit/releases/tag/v2.3.19)
+### XX/XX/2026
+
+**Bugfix:**
+* With a cover page, the navbar shows at the top of the home page's content once the cover is scrolled past
+
 ## [v2.3.18](https://github.com/hibbitts-design/docsify-open-course-starter-kit/releases/tag/v2.3.18)
 ### 12/18/2026
 
