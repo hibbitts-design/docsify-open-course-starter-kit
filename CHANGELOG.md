@@ -1,9 +1,13 @@
 # Changelog
 
 ## [v2.3.20](https://github.com/hibbitts-design/docsify-open-course-starter-kit/releases/tag/v2.3.20)
-### XX/XX/2026
+### 12/20/2026
+
+**New:**
+* Sites follow each reader's light or dark setting (Auto) by default, as Docsify-This templates and Docsify Site Starter sites do – comment out the Core Dark line in `docs/index.html` for light only
 
 **Improved:**
+* Pages embedded in an LMS (`?embedded=true`) are light, as most LMSs are, even when the site follows each reader's light or dark setting – add `&dark-mode=auto` for an LMS with a dark mode
 * The Use this Template button uses the site's font
 * The Use this Template button's look is in docsify-v5-core.css (its `template-button` class), so restyling it doesn't touch the pages
 
