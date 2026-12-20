@@ -124,6 +124,8 @@ https://hibbitts-design.github.io/demo-docsify-open-course-starter-kit/#/resourc
 Example Docsify page displaying only page content (i.e., no sidebar is shown):  
 https://hibbitts-design.github.io/demo-docsify-open-course-starter-kit/#/resources?embedded=true  
 
+Embedded pages are light, as most LMSs are, even when the site follows each reader's light or dark setting. If your LMS has a dark mode, add `&dark-mode=auto`, such as `?embedded=true&dark-mode=auto`.
+
 To optionally show a page Table of Contents (based on included Headers), use the following:
 
 `?embedded=true&toc=true`
