@@ -6,7 +6,7 @@ Every module at a glance. The [Schedule](schedule.md) lists each week's readings
 
 <div class="card">
 
-## [:fas fa-cubes: What is usability and user experience design?](module-01) <!-- {docsify-ignore} -->
+## [:fas fa-cubes: What is usability and user experience design?](module-01.md) <!-- {docsify-ignore} -->
 
 Usability, user-centred design and design thinking.
 
@@ -16,7 +16,7 @@ Usability, user-centred design and design thinking.
 
 <div class="card">
 
-## [:fas fa-cubes: What does a holistic user experience design process look like?](module-02) <!-- {docsify-ignore} -->
+## [:fas fa-cubes: What does a holistic user experience design process look like?](module-02.md) <!-- {docsify-ignore} -->
 
 UX design processes, from Lean and Agile UX to task analysis and usability goals.
 
@@ -26,7 +26,7 @@ UX design processes, from Lean and Agile UX to task analysis and usability goals
 
 <div class="card">
 
-## [:fas fa-cubes: How to make more strategic design decisions?](module-03) <!-- {docsify-ignore} -->
+## [:fas fa-cubes: How to make more strategic design decisions?](module-03.md) <!-- {docsify-ignore} -->
 
 Journey maps, value propositions and UX strategy.
 
@@ -36,7 +36,7 @@ Journey maps, value propositions and UX strategy.
 
 <div class="card">
 
-## [:fas fa-cubes: How to explore and communicate possible design solutions?](module-04) <!-- {docsify-ignore} -->
+## [:fas fa-cubes: How to explore and communicate possible design solutions?](module-04.md) <!-- {docsify-ignore} -->
 
 Sketching, storyboards, scenarios and prototyping.
 
@@ -46,7 +46,7 @@ Sketching, storyboards, scenarios and prototyping.
 
 <div class="card">
 
-## [:fas fa-cubes: How to plan, conduct, and summarize usability tests?](module-05) <!-- {docsify-ignore} -->
+## [:fas fa-cubes: How to plan, conduct, and summarize usability tests?](module-05.md) <!-- {docsify-ignore} -->
 
 Planning and running usability tests, including the 5-second test.
 
@@ -56,7 +56,7 @@ Planning and running usability tests, including the 5-second test.
 
 <div class="card">
 
-## [:fas fa-cubes: How to conduct a usability inspection?](module-06) <!-- {docsify-ignore} -->
+## [:fas fa-cubes: How to conduct a usability inspection?](module-06.md) <!-- {docsify-ignore} -->
 
 Design heuristics and other ways to inspect an interface.
 
@@ -66,7 +66,7 @@ Design heuristics and other ways to inspect an interface.
 
 <div class="card">
 
-## [:fas fa-cubes: How to design for mobile and multi-device usage?](module-07) <!-- {docsify-ignore} -->
+## [:fas fa-cubes: How to design for mobile and multi-device usage?](module-07.md) <!-- {docsify-ignore} -->
 
 Responsive, mobile-first design for many kinds of devices.
 
@@ -76,7 +76,7 @@ Responsive, mobile-first design for many kinds of devices.
 
 <div class="card">
 
-## [:fas fa-cubes: How to understand and communicate people's needs and behaviours?](module-08) <!-- {docsify-ignore} -->
+## [:fas fa-cubes: How to understand and communicate people's needs and behaviours?](module-08.md) <!-- {docsify-ignore} -->
 
 User research to learn what people need and how they behave.
 
@@ -86,7 +86,7 @@ User research to learn what people need and how they behave.
 
 <div class="card">
 
-## [:fas fa-cubes: How to review and refine your user research findings?](module-09) <!-- {docsify-ignore} -->
+## [:fas fa-cubes: How to review and refine your user research findings?](module-09.md) <!-- {docsify-ignore} -->
 
 Reviewing your research findings and refining them.
 
@@ -100,7 +100,7 @@ Reviewing your research findings and refining them.
 
 <div class="card">
 
-## [:fas fa-cubes: How to design products for how people think, learn and feel?](module-10) {docsify-ignore}
+## [:fas fa-cubes: How to design products for how people think, learn and feel?](module-10.md) {docsify-ignore}
 
 Designing for how people think, learn and feel, including writing for accessibility.
 
@@ -110,7 +110,7 @@ Designing for how people think, learn and feel, including writing for accessibil
 
 <div class="card">
 
-## [:fas fa-cubes: What are the essentials of effective visual communication?](module-11) {docsify-ignore}
+## [:fas fa-cubes: What are the essentials of effective visual communication?](module-11.md) {docsify-ignore}
 
 Visual design essentials, including accessible visual design.
 
@@ -120,7 +120,7 @@ Visual design essentials, including accessible visual design.
 
 <div class="card">
 
-## [:fas fa-cubes: How to get useful feedback on your design work?](module-12) {docsify-ignore}
+## [:fas fa-cubes: How to get useful feedback on your design work?](module-12.md) {docsify-ignore}
 
 Design reviews, and how to give and receive criticism.
 
@@ -130,7 +130,7 @@ Design reviews, and how to give and receive criticism.
 
 <div class="card">
 
-## [:fas fa-cubes: What can we learn from UX practitioners?](module-13) {docsify-ignore}
+## [:fas fa-cubes: What can we learn from UX practitioners?](module-13.md) {docsify-ignore}
 
 A guest speaker shares lessons from UX practice.
 
