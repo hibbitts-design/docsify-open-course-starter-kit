@@ -183,7 +183,14 @@ In addition to using URL parameters when embedding Docsify page content into oth
 2. Locate the line `var ToC = false;` and change it to `var ToC = true;`.
 3. Save the `index.html` file and reload site.
 
-Please note a page must have a series of Headings (#, ##, ###) for the Table of Contents to be displayed correctly.
+A page needs at least three headings (`##` or `###`) for the Table of Contents to be displayed. Its title and headings in cards don't count.
+
+To leave it off a page, such as a course's home page, add these two lines at the end of its Markdown file:
+
+```html
+<!-- Hides the Table of Contents on this page -->
+<style>aside.nav { display: none !important; } section.content { justify-content: start !important; }</style>
+```
 
 ❛❜ Setting the Name of your Docsify Site 
 ---  
